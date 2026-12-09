@@ -114,3 +114,5 @@
   .footer-main { padding: 0 20px 32px; }
   .footer-bottom { padding: 16px 20px; }
 }
+.footer-seal { display: block; width: 100px; margin-top: 18px; }
+.footer-seal img { display: block; width: 100px; height: 100px; }
