@@ -41,3 +41,12 @@ html[lang="es"] body>nav .hamburger{display:flex!important}
 @media(min-width:1001px) and (max-width:1400px){
 html[lang="es"] body>nav:has(.hamburger) .mpnav-logo>span,html[lang="es"] body>nav:has(.hamburger) .nav-logo>span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
 }
+/* Sign In stays in the header on phones */
+@media(max-width:800px){
+body>nav a.nav-signup.nav-signup,body>nav.mpnav a.mpnav-cta.mpnav-cta{display:inline-flex;align-items:center}
+}
+@media(max-width:400px){
+body>nav:has(.nav-signup){padding-left:12px;padding-right:12px}
+}
+/* a menu taller than the screen scrolls, so its last items can be reached */
+.mobile-nav.mobile-nav{overflow-y:auto}
