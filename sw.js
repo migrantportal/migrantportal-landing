@@ -5,7 +5,7 @@
  * - Offline fallback page for navigations
  * Bump CACHE_NAME on every deploy.
  */
-const CACHE_NAME = 'migrantportal-v190';
+const CACHE_NAME = 'migrantportal-v191';
 const OFFLINE_URL = '/offline';
 
 const PRECACHE_URLS = [
